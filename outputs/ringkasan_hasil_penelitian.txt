@@ -1,0 +1,44 @@
+
+RINGKASAN HASIL PENELITIAN
+
+Judul:
+Klasifikasi Kematangan Alpukat Berbasis Random Forest dengan Analisis Feature Importance
+
+Jumlah data:
+250 baris
+
+Jumlah fitur:
+8 fitur prediktor
+
+Jumlah kelas target:
+5 kelas
+
+Kelas target:
+breaking, firm-ripe, hard, pre-conditioned, ripe
+
+Metode:
+Random Forest Classifier
+
+Skema pembagian data:
+Training 80 persen dan testing 20 persen dengan stratified split.
+
+Hasil evaluasi data uji:
+Accuracy: 1.0000
+Precision Macro: 1.0000
+Recall Macro: 1.0000
+F1-Score Macro: 1.0000
+
+Hasil cross validation:
+Mean Accuracy: 1.0000
+Mean Precision Macro: 1.0000
+Mean Recall Macro: 1.0000
+Mean F1 Macro: 1.0000
+
+Fitur terpenting berdasarkan Random Forest Feature Importance:
+firmness dengan skor 0.2560
+
+Fitur terpenting berdasarkan Permutation Feature Importance:
+color_category dengan skor 0.1412
+
+Interpretasi awal:
+Random Forest mampu mengklasifikasikan tingkat kematangan alpukat berdasarkan fitur fisik. Feature importance membantu menjelaskan fitur mana yang paling kuat dalam membedakan kelas kematangan. Hasil ini dapat menjadi dasar awal untuk sistem pendukung klasifikasi kematangan alpukat berbasis data fisik non-destruktif.

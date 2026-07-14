@@ -1,0 +1,26 @@
+
+TEMPLATE NARASI HASIL DAN PEMBAHASAN
+
+1. Deskripsi Dataset
+
+Penelitian ini menggunakan dataset klasifikasi kematangan alpukat yang terdiri atas 250 data dan 9 kolom. Variabel target dalam penelitian ini adalah ripeness, sedangkan variabel prediktor terdiri atas firmness, hue, saturation, brightness, color_category, sound_db, weight_g, dan size_cm3. Hasil pemeriksaan awal menunjukkan bahwa dataset tidak memiliki nilai kosong dan jumlah data duplikat sebanyak 0.
+
+2. Distribusi Kelas
+
+Variabel target terdiri atas 5 kelas, yaitu breaking, firm-ripe, hard, pre-conditioned, ripe. Distribusi kelas perlu diperiksa untuk memastikan model tidak berat pada kelas tertentu. Hasil distribusi kelas tersimpan pada Tabel 4 dan divisualisasikan pada Grafik 1.
+
+3. Hasil Evaluasi Random Forest
+
+Model Random Forest diuji menggunakan data uji sebesar 20 persen dari total data. Hasil evaluasi menunjukkan nilai accuracy sebesar 1.0000, precision macro sebesar 1.0000, recall macro sebesar 1.0000, dan f1-score macro sebesar 1.0000. Nilai tersebut menunjukkan kemampuan model dalam membedakan tingkat kematangan alpukat berdasarkan fitur fisik yang tersedia.
+
+4. Hasil Confusion Matrix
+
+Confusion matrix digunakan untuk melihat jumlah prediksi benar dan salah pada setiap kelas kematangan. Hasil confusion matrix menunjukkan pola kesalahan model pada kelas tertentu. Informasi ini penting karena akurasi saja belum cukup untuk menjelaskan kualitas prediksi pada data multi-kelas.
+
+5. Analisis Feature Importance
+
+Analisis feature importance menunjukkan bahwa fitur firmness memiliki kontribusi terbesar berdasarkan Random Forest Feature Importance. Sementara itu, permutation feature importance menunjukkan bahwa fitur color_category memberikan penurunan performa terbesar ketika nilainya diacak. Hasil ini menunjukkan bahwa fitur tersebut memiliki peran penting dalam proses klasifikasi kematangan alpukat.
+
+6. Implikasi
+
+Hasil penelitian ini menunjukkan bahwa Random Forest dapat digunakan sebagai model awal untuk klasifikasi kematangan alpukat berbasis fitur fisik non-destruktif. Model ini juga memberikan informasi mengenai fitur yang paling berpengaruh, sehingga hasil prediksi lebih mudah dijelaskan. Karena dataset bersifat sintetis, penelitian lanjutan perlu menguji model pada data lapangan dari pengukuran alpukat nyata.
